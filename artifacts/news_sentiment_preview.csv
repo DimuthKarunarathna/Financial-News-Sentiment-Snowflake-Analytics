@@ -1,0 +1,4 @@
+"QUERY","SENTIMENT_LABEL","FINBERT_POS","FINBERT_NEG","FINBERT_NEU","VADER_COMPOUND","PUBLISHED_AT"
+"MSFT","positive","0.94","0.019","0.041","0.66","2025-08-26 09:30"
+"AAPL","neutral","0.436","0.019","0.545","0","2025-08-25 13:00"
+2 Row(s) produced. Time Elapsed: 0.346s
